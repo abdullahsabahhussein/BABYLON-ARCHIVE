@@ -1,4 +1,4 @@
-
+ 
 var contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
