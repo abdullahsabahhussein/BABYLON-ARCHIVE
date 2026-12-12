@@ -45,7 +45,7 @@ main section img{display:block;width:75%;height:auto;margin:20px auto}
 /* ===== Contact Form ===== */
 form{width:80%;margin:25px auto}
 label{display:block;color:#493326;margin:15px 0 8px}
-input[type=text],input[type=email],textarea{width:100%;padding:12px;border:1px solid #c8b596;background:#faf7f0;font-family:Arial,sans-serif}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;padding:12px;border:1px solid #c8b596;background:#faf7f0;font-family:Arial,sans-serif}
 textarea{height:120px}
 input[type=submit]{padding:12px 25px;margin-top:18px}
 
@@ -141,3 +141,22 @@ input,textarea{max-width:100%;font-size:1rem}
 }
 
 body.dark-mode .heritage-list{color:#d6c8b5}
+
+/* Uniform images */
+.welcome img{aspect-ratio:16/7;object-fit:cover}
+main section img{aspect-ratio:16/9;object-fit:cover}
+#discover article img{width:100%;aspect-ratio:4/3;object-fit:cover;margin:0 0 10px}
+.gallery-container img{aspect-ratio:4/3;height:auto;object-fit:cover}
+#discover article{min-height:26rem}
+@media screen and (max-width:600px){
+    #discover article{min-height:0}
+    .gallery-container img{height:auto}
+}
+
+/* Highlight cards */
+.highlight-card img{width:100%;aspect-ratio:4/3;object-fit:cover;margin:0 0 .75rem}
+body.dark-mode .highlight-card{background:#302419;border-color:#705536}
+body.dark-mode .highlight-card h3{color:#d9b878}
+
+body.dark-mode label{color:#e8dcc8}
+body.dark-mode .quiz-option{color:#fff}

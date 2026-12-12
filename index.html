@@ -7,8 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Babylon Archive</title>
-<link rel="icon" type="ic.png" href="ishtar-gate.jpg">
-    <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="images/ic.png">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -36,7 +36,7 @@
         <!-- Welcome Section -->
         <section class="welcome">
 
-            <img src="hero.jpg" alt="Ancient Babylon">
+            <img src="images/hero.jpg" alt="Ancient Babylon">
 
             <h2>Explore the History of Babylon</h2>
 
@@ -51,6 +51,29 @@
         </section>
 
 
+        <!-- Services / Highlights Section -->
+        <section id="highlights" class="services highlights">
+            <h2>Highlights of Babylon</h2>
+            <p>Discover the history, architecture and cultural achievements of ancient Babylon.</p>
+            <div class="highlight-container">
+                <article class="highlight-card">
+                    <img src="images/4.jpg" alt="Nebuchadnezzar II">
+                    <h3>Ancient History</h3>
+                    <p>Explore important periods, rulers and events that shaped Babylon.</p>
+                </article>
+                <article class="highlight-card">
+                    <img src="images/babylon-palace.jpg" alt="Babylon Palace">
+                    <h3>Remarkable Architecture</h3>
+                    <p>Discover famous monuments, gates and artistic achievements.</p>
+                </article>
+                <article class="highlight-card">
+                    <img src="images/cuneiform-tablet.jpg" alt="Cuneiform Tablet">
+                    <h3>Cultural Heritage</h3>
+                    <p>Learn about ancient writing, traditions and archaeological discoveries.</p>
+                </article>
+            </div>
+        </section>
+
         <!-- Discover Section -->
         <section id="discover">
 
@@ -63,7 +86,7 @@
 
             <article>
 
-                <img src="ishtar-gate.jpg" alt="Ishtar Gate">
+                <img src="images/ishtar-gate.jpg" alt="Ishtar Gate">
 
                 <h3>Ishtar Gate</h3>
                 <button onclick="showInfo('ishtarInfo')">Learn More</button>
@@ -84,7 +107,7 @@
 
             <article>
 
-                <img src="lion-of-babylon.jpg" alt="Lion of Babylon">
+                <img src="images/lion-of-babylon.jpg" alt="Lion of Babylon">
 
                 <h3>Lion of Babylon</h3>
                 <button onclick="showInfo('lionInfo')">Learn More</button>
@@ -105,7 +128,7 @@
 
             <article>
 
-                <img src="cuneiform-tablet.jpg" alt="Cuneiform Tablet">
+                <img src="images/cuneiform-tablet.jpg" alt="Cuneiform Tablet">
 
                 <h3>Ancient Writing</h3>
                 <button onclick="showInfo('writingInfo')">Learn More</button>
@@ -138,9 +161,9 @@
 
         <h3>1. Where was ancient Babylon located?</h3>
 
-        <input type="radio" name="q1" value="wrong"> Egypt<br>
-        <input type="radio" name="q1" value="correct"> Mesopotamia<br>
-        <input type="radio" name="q1" value="wrong"> Greece<br>
+        <input type="radio" id="q1option1" name="q1" value="wrong"> <label class="quiz-option" for="q1option1">Egypt</label><br>
+        <input type="radio" id="q1option2" name="q1" value="correct"> <label class="quiz-option" for="q1option2">Mesopotamia</label><br>
+        <input type="radio" id="q1option3" name="q1" value="wrong"> <label class="quiz-option" for="q1option3">Greece</label><br>
 
     </div>
 
@@ -148,9 +171,9 @@
 
         <h3>2. What is the famous blue gate of Babylon called?</h3>
 
-        <input type="radio" name="q2" value="correct"> Ishtar Gate<br>
-        <input type="radio" name="q2" value="wrong"> Lion Gate<br>
-        <input type="radio" name="q2" value="wrong"> Royal Gate<br>
+        <input type="radio" id="q2option1" name="q2" value="correct"> <label class="quiz-option" for="q2option1">Ishtar Gate</label><br>
+        <input type="radio" id="q2option2" name="q2" value="wrong"> <label class="quiz-option" for="q2option2">Lion Gate</label><br>
+        <input type="radio" id="q2option3" name="q2" value="wrong"> <label class="quiz-option" for="q2option3">Royal Gate</label><br>
 
     </div>
 
@@ -158,9 +181,9 @@
 
         <h3>3. Which writing system was used in ancient Mesopotamia?</h3>
 
-        <input type="radio" name="q3" value="wrong"> Latin<br>
-        <input type="radio" name="q3" value="correct"> Cuneiform<br>
-        <input type="radio" name="q3" value="wrong"> Greek<br>
+        <input type="radio" id="q3option1" name="q3" value="wrong"> <label class="quiz-option" for="q3option1">Latin</label><br>
+        <input type="radio" id="q3option2" name="q3" value="correct"> <label class="quiz-option" for="q3option2">Cuneiform</label><br>
+        <input type="radio" id="q3option3" name="q3" value="wrong"> <label class="quiz-option" for="q3option3">Greek</label><br>
 
     </div>
 
@@ -168,9 +191,9 @@
 
         <h3>4. Which river was near ancient Babylon?</h3>
 
-        <input type="radio" name="q4" value="correct"> Euphrates<br>
-        <input type="radio" name="q4" value="wrong"> Nile<br>
-        <input type="radio" name="q4" value="wrong"> Amazon<br>
+        <input type="radio" id="q4option1" name="q4" value="correct"> <label class="quiz-option" for="q4option1">Euphrates</label><br>
+        <input type="radio" id="q4option2" name="q4" value="wrong"> <label class="quiz-option" for="q4option2">Nile</label><br>
+        <input type="radio" id="q4option3" name="q4" value="wrong"> <label class="quiz-option" for="q4option3">Amazon</label><br>
 
     </div>
 
@@ -178,9 +201,9 @@
 
         <h3>5. Babylon was part of which ancient region?</h3>
 
-        <input type="radio" name="q5" value="wrong"> Scandinavia<br>
-        <input type="radio" name="q5" value="correct"> Mesopotamia<br>
-        <input type="radio" name="q5" value="wrong"> China<br>
+        <input type="radio" id="q5option1" name="q5" value="wrong"> <label class="quiz-option" for="q5option1">Scandinavia</label><br>
+        <input type="radio" id="q5option2" name="q5" value="correct"> <label class="quiz-option" for="q5option2">Mesopotamia</label><br>
+        <input type="radio" id="q5option3" name="q5" value="wrong"> <label class="quiz-option" for="q5option3">China</label><br>
 
     </div>
 
@@ -199,43 +222,43 @@
 
     <div class="gallery-container">
 
-    <img src="ishtar-gate.jpg"
+    <img src="images/ishtar-gate.jpg"
          alt="Ishtar Gate"
          onclick="showGalleryImage(this.src)">
 
-    <img src="lion-of-babylon.jpg"
+    <img src="images/lion-of-babylon.jpg"
          alt="Lion of Babylon"
          onclick="showGalleryImage(this.src)">
 
-    <img src="cuneiform-tablet.jpg"
+    <img src="images/cuneiform-tablet.jpg"
          alt="Cuneiform Tablet"
          onclick="showGalleryImage(this.src)">
 
-    <img src="babylon-palace.jpg"
+    <img src="images/babylon-palace.jpg"
          alt="Babylon Palace"
          onclick="showGalleryImage(this.src)">
 
-    <img src="8.jpg"
+    <img src="images/8.jpg"
          alt="Processional Street"
          onclick="showGalleryImage(this.src)">
 
-    <img src="3.jpg"
+    <img src="images/3.jpg"
          alt="Mushussu Dragon"
          onclick="showGalleryImage(this.src)">
 
-    <img src="4.jpg"
+    <img src="images/4.jpg"
          alt="Nebuchadnezzar II"
          onclick="showGalleryImage(this.src)">
 
-    <img src="5.jpg"
+    <img src="images/5.jpg"
          alt="Cylinder Seal"
          onclick="showGalleryImage(this.src)">
 
-    <img src="6.jpg"
+    <img src="images/6.jpg"
          alt="Babylonian Lion Relief"
          onclick="showGalleryImage(this.src)">
 
-    <img src="7.jpg"
+    <img src="images/7.jpg"
          alt="Ancient Babylon Ruins"
          onclick="showGalleryImage(this.src)">
 
@@ -314,7 +337,7 @@
         <!-- History Section -->
         <section>
 
-            <img src="babylon-palace.jpg" alt="Ancient Babylon Palace">
+            <img src="images/babylon-palace.jpg" alt="Ancient Babylon Palace">
 
             <h2>Preserving History</h2>
 
@@ -344,7 +367,7 @@
     <p>بابل... إرث حضارة لا يُنسى</p>
 
 </footer>
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
 
 </body>
 </html>
