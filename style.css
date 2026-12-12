@@ -1,0 +1,114 @@
+/* ===== General ===== */
+body{margin:0;padding:0;font-family:Georgia,serif;background:#eee9df;color:#30251d}
+main{width:90%;margin:auto}
+#discover,#gallery,#timeline,.gallery-container{text-align:center}
+
+/* ===== Header ===== */
+header{background:#211811;color:#d9b878;text-align:center;padding:35px 15px}
+header h1{font-size:38px;letter-spacing:5px;margin:10px}
+header p{color:#d6c5a8;font-size:16px}
+
+/* ===== Navigation ===== */
+nav{background:#493326;padding:15px}
+nav ul{list-style:none;padding:0;margin:0;text-align:center}
+nav li{display:inline-block;margin:0 20px}
+nav a{color:#fff;text-decoration:none;font-size:16px}
+nav a:hover{color:#e4bd79}
+
+/* ===== Sections ===== */
+section{background:#fffdf8;margin:35px 0;padding:30px;border:1px solid #d8c8ad}
+section h2{color:#79502e;text-align:center;font-size:29px;margin-bottom:20px}
+section p{color:#66594b;font-size:16px;line-height:1.8;text-align:center}
+main section img{display:block;width:75%;height:auto;margin:20px auto}
+
+/* ===== Welcome ===== */
+.welcome{background:#211811;color:#fff;text-align:center;padding:20px}
+.welcome img{width:100%;height:auto}
+.welcome h2{color:#e4bd79;font-size:32px}
+.welcome p{color:#e1d5c4}
+.welcome a{display:inline-block;background:#9a7041;color:#fff;text-decoration:none;padding:13px 28px;margin-top:15px}
+
+/* ===== Discover Cards ===== */
+#discover article{display:inline-block;vertical-align:top;width:27%;margin:1%;padding:1%;background:#f1e9dc;border:1px solid #d5c2a4;text-align:center}
+#discover article img{width:100%;height:auto}
+#discover article h3{color:#79502e;font-size:20px}
+#discover article p{font-size:14px}
+.artifact-info{display:none;background:#fffdf8;color:#493326;padding:15px;margin-top:15px;border:1px solid #d8c8ad;line-height:1.7}
+
+/* ===== Buttons (shared) ===== */
+#discover article button,.timeline-item button,#quiz button,#imageViewer button,input[type=submit],#themeButton{border:none;color:#fff;cursor:pointer}
+#discover article button,input[type=submit]{background:#79502e}
+#discover article button:hover,input[type=submit]:hover{background:#493326}
+.welcome a:hover,#quiz button:hover,.timeline-item button:hover,#themeButton:hover{background:#704526}
+#discover article button{padding:10px 20px;margin-top:10px}
+
+/* ===== Contact Form ===== */
+form{width:80%;margin:25px auto}
+label{display:block;color:#493326;margin:15px 0 8px}
+input[type=text],input[type=email],textarea{width:100%;padding:12px;border:1px solid #c8b596;background:#faf7f0;font-family:Arial,sans-serif}
+textarea{height:120px}
+input[type=submit]{padding:12px 25px;margin-top:18px}
+
+/* ===== Footer ===== */
+footer{background:#211811;color:#e4bd79;text-align:center;padding:25px}
+footer p:last-child{font-size:18px}
+
+/* ===== Babylon Quiz ===== */
+#quiz{background:#211811;color:#fff}
+#quiz h2,.question h3{color:#e4bd79}
+#quiz>p{color:#e1d5c4}
+.question{background:#493326;padding:20px;margin:20px 0;border:1px solid #9a7041}
+.question input{margin:10px}
+#quiz button{background:#9a7041;padding:13px 25px;font-size:16px}
+#quizResult{color:#e4bd79;text-align:center;margin-top:20px}
+
+/* ===== Babylon Gallery ===== */
+.gallery-container{width:100%}
+.gallery-container img{display:inline-block;vertical-align:top;width:29%;height:220px;object-fit:cover;margin:1%;border:3px solid #d8c8ad;cursor:pointer;box-sizing:border-box}
+.gallery-container img:hover{opacity:.8}
+
+/* ===== Image Viewer ===== */
+#imageViewer{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.9);text-align:center;z-index:1000}
+#imageViewer button{display:block;margin:25px auto;padding:12px 25px;background:#9a7041}
+#largeImage{max-width:80%;max-height:75%;margin:10px auto;border:3px solid #d9b878}
+
+/* ===== Theme Button ===== */
+#themeButton{display:inline-flex;align-items:center;justify-content:center;width:45px;height:45px;padding:0;margin:15px;border-radius:50%;background:#9a7041;font-size:20px;box-sizing:border-box}
+
+/* ===== Babylon Timeline ===== */
+.timeline-container{max-width:800px;margin:30px auto;text-align:left}
+.timeline-item{background:#f5efe5;border-left:5px solid #9a7041;padding:20px;margin:20px 0;box-shadow:0 3px 10px rgba(0,0,0,.1);transition:.3s}
+.timeline-item:hover{transform:translateX(5px)}
+.timeline-item h3{color:#80572f}
+.timeline-item p{line-height:1.8}
+.timeline-item button{background:#9a7041;padding:10px 20px;margin-top:10px}
+
+/* ===== Dark Mode ===== */
+body.dark-mode{background:#17130f;color:#e8dcc8}
+body.dark-mode header,body.dark-mode footer{background:#100d0a;color:#d9b878}
+body.dark-mode nav{background:#241b14}
+body.dark-mode nav a{color:#e8dcc8}
+body.dark-mode nav a:hover{color:#d9b878}
+body.dark-mode section{background:#211a14;color:#e8dcc8;border-color:#59432e;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+body.dark-mode section h2,body.dark-mode #discover article h3,body.dark-mode .timeline-item h3{color:#d9b878}
+body.dark-mode section p{color:#d6c8b5}
+body.dark-mode #quiz,body.dark-mode #gallery{background:#211a14}
+body.dark-mode #discover article,body.dark-mode .artifact-info,body.dark-mode .question,body.dark-mode .timeline-item{background:#302419;color:#e8dcc8}
+body.dark-mode #discover article,body.dark-mode .artifact-info{border-color:#705536}
+body.dark-mode .timeline-item{border-color:#d9b878}
+body.dark-mode input,body.dark-mode textarea{background:#302419;color:#fff0d8;border:1px solid #705536}
+body.dark-mode input::placeholder,body.dark-mode textarea::placeholder{color:#b9a58c}
+body.dark-mode button{background:#9a7041;color:#fff}
+body.dark-mode button:hover{background:#bd9258}
+
+/* ===== Responsive ===== */
+@media screen and (max-width:600px){
+    main{width:95%}
+    header h1{font-size:27px}
+    nav li{margin:5px 8px}
+    #discover article{width:90%;margin:10px auto}
+    main section img{width:100%}
+    form{width:90%}
+    .gallery-container img{width:90%;height:200px}
+    #largeImage{max-width:90%}
+}

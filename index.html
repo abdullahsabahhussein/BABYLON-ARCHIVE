@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Babylon Archive</title>
+<link rel="icon" type="ic.png" href="ishtar-gate.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>BABYLON ARCHIVE</h1>
+        <p>Discover the Legacy of Ancient Babylon</p>
+
+        <!-- Navigation -->
+        <nav>
+         <button onclick="toggleTheme()" id="themeButton" title="Change Theme">🌙</button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Main -->
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <img src="hero.jpg" alt="Ancient Babylon">
+
+            <h2>Explore the History of Babylon</h2>
+
+            <p>
+                Welcome to Babylon Archive, a digital space
+                dedicated to the history, culture and heritage
+                of ancient Babylon.
+            </p>
+
+            <a href="#discover">Discover More</a>
+
+        </section>
+
+
+        <!-- Discover Section -->
+        <section id="discover">
+
+            <h2>Discover Babylon</h2>
+
+            <p>
+                Explore some of the most remarkable symbols
+                and historical treasures of Babylon.
+            </p>
+
+            <article>
+
+                <img src="ishtar-gate.jpg" alt="Ishtar Gate">
+
+                <h3>Ishtar Gate</h3>
+                <button onclick="showInfo('ishtarInfo')">Learn More</button>
+
+<p id="ishtarInfo" class="artifact-info">
+    The Ishtar Gate was one of the main entrances
+    to ancient Babylon. It was decorated with blue
+    glazed bricks and animal figures.
+</p>
+
+                <p>
+                    Discover one of the most famous monuments
+                    of ancient Babylon.
+                </p>
+
+            </article>
+
+
+            <article>
+
+                <img src="lion-of-babylon.jpg" alt="Lion of Babylon">
+
+                <h3>Lion of Babylon</h3>
+                <button onclick="showInfo('lionInfo')">Learn More</button>
+
+<p id="lionInfo" class="artifact-info">
+    The Lion of Babylon is a famous historical
+    symbol representing the power and heritage
+    of ancient Babylon.
+</p>
+
+                <p>
+                    A historical symbol connected with
+                    Babylonian civilization.
+                </p>
+
+            </article>
+
+
+            <article>
+
+                <img src="cuneiform-tablet.jpg" alt="Cuneiform Tablet">
+
+                <h3>Ancient Writing</h3>
+                <button onclick="showInfo('writingInfo')">Learn More</button>
+
+<p id="writingInfo" class="artifact-info">
+    Cuneiform was an ancient writing system
+    used in Mesopotamia. It was written on
+    clay tablets using a reed stylus.
+</p>
+
+                <p>
+                    Learn about the ancient writing
+                    of Mesopotamia.
+                </p>
+
+            </article>
+ 
+        </section>
+
+
+<!-- Babylon Quiz Section -->
+
+<section id="quiz">
+
+    <h2>Test Your Knowledge</h2>
+
+    <p>How much do you know about ancient Babylon?</p>
+
+    <div class="question">
+
+        <h3>1. Where was ancient Babylon located?</h3>
+
+        <input type="radio" name="q1" value="wrong"> Egypt<br>
+        <input type="radio" name="q1" value="correct"> Mesopotamia<br>
+        <input type="radio" name="q1" value="wrong"> Greece<br>
+
+    </div>
+
+    <div class="question">
+
+        <h3>2. What is the famous blue gate of Babylon called?</h3>
+
+        <input type="radio" name="q2" value="correct"> Ishtar Gate<br>
+        <input type="radio" name="q2" value="wrong"> Lion Gate<br>
+        <input type="radio" name="q2" value="wrong"> Royal Gate<br>
+
+    </div>
+
+    <div class="question">
+
+        <h3>3. Which writing system was used in ancient Mesopotamia?</h3>
+
+        <input type="radio" name="q3" value="wrong"> Latin<br>
+        <input type="radio" name="q3" value="correct"> Cuneiform<br>
+        <input type="radio" name="q3" value="wrong"> Greek<br>
+
+    </div>
+
+    <div class="question">
+
+        <h3>4. Which river was near ancient Babylon?</h3>
+
+        <input type="radio" name="q4" value="correct"> Euphrates<br>
+        <input type="radio" name="q4" value="wrong"> Nile<br>
+        <input type="radio" name="q4" value="wrong"> Amazon<br>
+
+    </div>
+
+    <div class="question">
+
+        <h3>5. Babylon was part of which ancient region?</h3>
+
+        <input type="radio" name="q5" value="wrong"> Scandinavia<br>
+        <input type="radio" name="q5" value="correct"> Mesopotamia<br>
+        <input type="radio" name="q5" value="wrong"> China<br>
+
+    </div>
+
+    <button onclick="checkQuiz()">Check Answers</button>
+
+    <h3 id="quizResult"></h3>
+
+</section>
+<!-- Babylon Gallery -->
+
+<section id="gallery">
+
+    <h2>Babylon Gallery</h2>
+
+    <p>Explore the beauty of ancient Babylon through images.</p>
+
+    <div class="gallery-container">
+
+    <img src="ishtar-gate.jpg"
+         alt="Ishtar Gate"
+         onclick="showGalleryImage(this.src)">
+
+    <img src="lion-of-babylon.jpg"
+         alt="Lion of Babylon"
+         onclick="showGalleryImage(this.src)">
+
+    <img src="cuneiform-tablet.jpg"
+         alt="Cuneiform Tablet"
+         onclick="showGalleryImage(this.src)">
+
+    <img src="babylon-palace.jpg"
+         alt="Babylon Palace"
+         onclick="showGalleryImage(this.src)">
+
+    <img src="8.jpg"
+         alt="Processional Street"
+         onclick="showGalleryImage(this.src)">
+
+    <img src="3.jpg"
+         alt="Mushussu Dragon"
+         onclick="showGalleryImage(this.src)">
+
+    <img src="4.jpg"
+         alt="Nebuchadnezzar II"
+         onclick="showGalleryImage(this.src)">
+
+    <img src="5.jpg"
+         alt="Cylinder Seal"
+         onclick="showGalleryImage(this.src)">
+
+    <img src="6.jpg"
+         alt="Babylonian Lion Relief"
+         onclick="showGalleryImage(this.src)">
+
+    <img src="7.jpg"
+         alt="Ancient Babylon Ruins"
+         onclick="showGalleryImage(this.src)">
+
+</div>
+
+</section>
+
+
+<!-- Image Viewer -->
+
+<div id="imageViewer">
+
+    <button onclick="closeGalleryImage()">Close X</button>
+
+    <img id="largeImage" src="" alt="Selected Babylon Image">
+
+</div>
+<!-- Babylon Timeline -->
+
+<section id="timeline">
+
+    <h2>Babylon Through Time</h2>
+
+    <p>رحلة عبر أهم المحطات التاريخية للحضارة البابلية.</p>
+
+    <div class="timeline-container">
+
+        <div class="timeline-item">
+            <h3>1894 BC – نشأة السلالة البابلية</h3>
+            <p>بدأت السلالة البابلية الأولى بالظهور، وأصبحت مدينة بابل مركزاً سياسياً مهماً.</p>
+            <button onclick="showInfo('time1')">Read More</button>
+            <p id="time1" class="artifact-info">
+                شهدت هذه المرحلة بداية صعود بابل كقوة سياسية في بلاد الرافدين.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1792 BC – عهد حمورابي</h3>
+            <p>وصل الملك حمورابي إلى الحكم وبدأ بتوسيع نفوذ الدولة البابلية.</p>
+            <button onclick="showInfo('time2')">Read More</button>
+            <p id="time2" class="artifact-info">
+                اشتهر حمورابي بمجموعته القانونية المعروفة بشريعة حمورابي، والتي تعد من أشهر المجموعات القانونية القديمة.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>626 BC – الدولة البابلية الحديثة</h3>
+            <p>بدأت مرحلة جديدة من القوة والازدهار في تاريخ بابل.</p>
+            <button onclick="showInfo('time3')">Read More</button>
+            <p id="time3" class="artifact-info">
+                أسس نبوبلاصر الدولة البابلية الحديثة، واستعادت بابل مكانتها السياسية في المنطقة.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>605 BC – عهد نبوخذ نصر الثاني</h3>
+            <p>شهدت بابل فترة من التطور العمراني والثقافي.</p>
+            <button onclick="showInfo('time4')">Read More</button>
+            <p id="time4" class="artifact-info">
+                ارتبط عهد نبوخذ نصر الثاني بتطوير مدينة بابل وتشييد معالم معمارية بارزة، منها بوابة عشتار.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>539 BC – سقوط بابل</h3>
+            <p>دخلت بابل تحت حكم الإمبراطورية الفارسية بقيادة كورش الثاني.</p>
+            <button onclick="showInfo('time5')">Read More</button>
+            <p id="time5" class="artifact-info">
+                انتهى الحكم البابلي المستقل بعد دخول قوات كورش الثاني إلى المدينة، لكن إرث الحضارة البابلية استمر عبر التاريخ.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+        <!-- History Section -->
+        <section>
+
+            <img src="babylon-palace.jpg" alt="Ancient Babylon Palace">
+
+            <h2>Preserving History</h2>
+
+            <p>
+                Babylon represents an important part
+                of human history and cultural heritage.
+            </p>
+
+            <a href="about.html">Learn More</a>
+
+        </section>
+
+
+        <!-- Location Section -->
+     
+
+    </main>
+
+
+    <!-- Footer -->
+   <footer>
+
+    <p>Babylon Archive © 2026</p>
+
+    <p>Explore History. Preserve Heritage.</p>
+
+    <p>بابل... إرث حضارة لا يُنسى</p>
+
+</footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
